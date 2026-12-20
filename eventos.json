@@ -1,7 +1,7 @@
 {
   "versao": 1,
   "cidade": "Porto Velho/RO",
-  "atualizado_em": "2026-12-20T10:15:00-04:00",
+  "atualizado_em": "2026-12-20T10:20:00-04:00",
   "eventos": [
     {
       "id": "natal-porto-velho-luz-2026-12-20",
@@ -170,6 +170,20 @@
       "fonte_url": "https://www.portovelho.ro.gov.br/noticias/59340",
       "atualizado_em": "2026-12-20T05:26:00-04:00",
       "validade": "2027-01-01T08:00:00-04:00"
+    },
+    {
+      "id": "reveillon-monarka-2026-12-31",
+      "nome": "Réveillon O Monarka",
+      "local": "O Monarka, Av. Carlos Gomes, 1374, Centro",
+      "inicio": "2026-12-31T22:00:00-04:00",
+      "solta": "2027-01-01T06:00:00-04:00",
+      "ponto_espera": "frente do Monarka, Carlos Gomes",
+      "hype": 3,
+      "motivo_hype": "camarotes esgotados",
+      "confirmado": true,
+      "fonte_url": "https://www.instagram.com/omonarkapvh/",
+      "atualizado_em": "2026-12-20T10:20:00-04:00",
+      "validade": "2027-01-01T06:00:00-04:00"
     },
     {
       "id": "natal-porto-velho-luz-2027-01-01",
@@ -352,6 +366,20 @@
       "fonte_url": "https://www.instagram.com/p/DgxXCyqh_BN/",
       "atualizado_em": "2026-12-20T10:15:00-04:00",
       "validade": "2026-12-25T04:00:00-04:00"
+    },
+    {
+      "id": "deep-tsunami-natal-2026-12-24",
+      "nome": "Tsunami Natal Fest - Deep Club (não confirmado)",
+      "local": "Deep Club, Av. Pinheiro Machado, 700, São Cristóvão",
+      "inicio": "2026-12-24T23:00:00-04:00",
+      "solta": "2026-12-25T06:00:00-04:00",
+      "ponto_espera": "frente da Deep, Pinheiro Machado",
+      "hype": 2,
+      "motivo_hype": "festa de Natal, local diverge numa indexação",
+      "confirmado": false,
+      "fonte_url": "https://tocaonde.com.br/",
+      "atualizado_em": "2026-12-20T10:20:00-04:00",
+      "validade": "2026-12-25T06:00:00-04:00"
     },
     {
       "id": "musical-o-jardim-2026-12-25-1830",
@@ -604,6 +632,20 @@
       "fonte_url": "https://tocaonde.com.br/events/430052-satiro-freitas-offcinaria-auto-pub-porto-velho",
       "atualizado_em": "2026-12-20T10:15:00-04:00",
       "validade": "2026-12-21T02:00:00-04:00"
+    },
+    {
+      "id": "offcinaria-ressaca-2026-12-21",
+      "nome": "Segunda da Ressaca - Offcinaria",
+      "local": "Offcinaria Auto Pub, Rua Jacy Paraná, 1974, Mato Grosso",
+      "inicio": "2026-12-21T21:00:00-04:00",
+      "solta": "2026-12-22T02:00:00-04:00",
+      "ponto_espera": "esquina Jacy Paraná x Salgado Filho",
+      "hype": 1,
+      "motivo_hype": "grade da casa no Instagram",
+      "confirmado": false,
+      "fonte_url": "https://www.instagram.com/oficinariaautopub/",
+      "atualizado_em": "2026-12-20T10:20:00-04:00",
+      "validade": "2026-12-22T02:00:00-04:00"
     },
     {
       "id": "i-love-90s-strike-2026-12-26",
