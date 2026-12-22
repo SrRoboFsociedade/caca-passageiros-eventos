@@ -1,22 +1,8 @@
 {
   "versao": 1,
   "cidade": "Porto Velho/RO",
-  "atualizado_em": "2026-12-21T05:25:00-04:00",
+  "atualizado_em": "2026-12-22T05:25:00-04:00",
   "eventos": [
-    {
-      "id": "pv-shopping-estendido-2026-12-21",
-      "nome": "Porto Velho Shopping horário estendido de Natal",
-      "local": "Porto Velho Shopping, Av. Rio Madeira, 3288",
-      "inicio": "2026-12-21T10:00:00-04:00",
-      "solta": "2026-12-21T23:00:00-04:00",
-      "ponto_espera": "embarque do shopping, Av. Rio Madeira",
-      "hype": 3,
-      "motivo_hype": "reta final de compras, fecha 23h",
-      "confirmado": true,
-      "fonte_url": "https://www.facebook.com/pvshopping/posts/pfbid0JgPaR77SKGMNqAypeunFksr9YiCvh6epn24eHqgdbMocfaVmjDCiLgYuv4fJXHeGl",
-      "atualizado_em": "2026-12-20T10:15:00-04:00",
-      "validade": "2026-12-21T23:00:00-04:00"
-    },
     {
       "id": "pv-shopping-estendido-2026-12-22",
       "nome": "Porto Velho Shopping horário estendido de Natal",
@@ -200,46 +186,18 @@
       "validade": "2027-01-04T02:00:00-04:00"
     },
     {
-      "id": "sorteio-nota-legal-2026-12-21",
-      "nome": "Sorteio Especial de Natal - Nota Legal Rondoniense",
-      "local": "Porto Velho Shopping, Av. Rio Madeira, 3288",
-      "inicio": "2026-12-21T19:00:00-04:00",
-      "solta": "2026-12-21T20:30:00-04:00",
-      "ponto_espera": "entrada principal do Porto Velho Shopping, Av. Rio Madeira",
-      "hype": 2,
-      "motivo_hype": ">R$ 650 mil, 70 prêmios e celular só para quem estiver presente; solta estimada, shopping segue aberto",
-      "confirmado": true,
-      "fonte_url": "https://www.sefin.ro.gov.br/conteudo.jsp?idConteudo=4963",
-      "atualizado_em": "2026-12-21T05:25:00-04:00",
-      "validade": "2026-12-21T23:00:00-04:00"
-    },
-    {
-      "id": "cinema-ceu-aberto-2026-12-21",
-      "nome": "Cinema a Céu Aberto - Natal Porto Velho Luz",
-      "local": "Parque da Cidade, Av. Calama",
-      "inicio": "2026-12-21T19:00:00-04:00",
-      "solta": "2026-12-21T21:00:00-04:00",
-      "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
-      "hype": 2,
-      "motivo_hype": "1a edição ~mil pessoas; solta estimada, duração não anunciada",
-      "confirmado": true,
-      "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59300",
-      "atualizado_em": "2026-12-20T05:26:00-04:00",
-      "validade": "2026-12-22T02:00:00-04:00"
-    },
-    {
-      "id": "natal-porto-velho-luz-2026-12-21",
-      "nome": "Natal Porto Velho Luz - Parque da Cidade",
+      "id": "villa-kids-parque-2026-12-22",
+      "nome": "Villa Kids - Meu Presente de Natal (Princesas e Heróis)",
       "local": "Parque da Cidade, Av. Calama, ao lado do Porto Velho Shopping",
-      "inicio": "2026-12-21T16:00:00-04:00",
-      "solta": "2026-12-21T22:00:00-04:00",
+      "inicio": "2026-12-22T20:00:00-04:00",
+      "solta": "2026-12-22T21:30:00-04:00",
       "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
       "hype": 2,
-      "motivo_hype": "abertura ~20 mil pessoas; dia útil, fluxo menor",
+      "motivo_hype": "gratuito, personagens infantis, 2 sessões únicas; solta estimada, parque fecha 22h",
       "confirmado": true,
-      "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59322",
-      "atualizado_em": "2026-12-20T05:26:00-04:00",
-      "validade": "2026-12-22T02:00:00-04:00"
+      "fonte_url": "https://agencia.portovelho.ro.gov.br/noticias/59364",
+      "atualizado_em": "2026-12-22T05:25:00-04:00",
+      "validade": "2026-12-22T22:00:00-04:00"
     },
     {
       "id": "natal-porto-velho-luz-2026-12-22",
@@ -254,6 +212,20 @@
       "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59322",
       "atualizado_em": "2026-12-20T05:26:00-04:00",
       "validade": "2026-12-23T02:00:00-04:00"
+    },
+    {
+      "id": "villa-kids-parque-2026-12-23",
+      "nome": "Villa Kids - Meu Presente de Natal (Princesas e Heróis)",
+      "local": "Parque da Cidade, Av. Calama, ao lado do Porto Velho Shopping",
+      "inicio": "2026-12-23T20:00:00-04:00",
+      "solta": "2026-12-23T21:30:00-04:00",
+      "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
+      "hype": 2,
+      "motivo_hype": "gratuito, personagens infantis, 2 sessões únicas; solta estimada, parque fecha 22h",
+      "confirmado": true,
+      "fonte_url": "https://agencia.portovelho.ro.gov.br/noticias/59364",
+      "atualizado_em": "2026-12-22T05:25:00-04:00",
+      "validade": "2026-12-23T22:00:00-04:00"
     },
     {
       "id": "natal-porto-velho-luz-2026-12-23",
@@ -508,18 +480,18 @@
       "validade": "2027-01-05T02:00:00-04:00"
     },
     {
-      "id": "feira-alphaville-2026-12-21",
-      "nome": "Feira do Alphaville (não confirmado)",
-      "local": "Praça Alphaville, Porto Velho",
-      "inicio": "2026-12-21T16:00:00-04:00",
-      "solta": "2026-12-21T22:00:00-04:00",
-      "ponto_espera": "entorno da Praça Alphaville",
-      "hype": 1,
-      "motivo_hype": "feira noturna de segunda, +100 feirantes; fonte única agregadora, confirmar edição de fim de ano",
-      "confirmado": false,
-      "fonte_url": "https://conteudo.feirin.com.br/feiras/feira-do-alphaville-porto-velho",
-      "atualizado_em": "2026-12-21T05:25:00-04:00",
-      "validade": "2026-12-21T22:00:00-04:00"
+      "id": "natal-porto-velho-luz-2027-01-05",
+      "nome": "Natal Porto Velho Luz - Parque da Cidade",
+      "local": "Parque da Cidade, Av. Calama, ao lado do Porto Velho Shopping",
+      "inicio": "2027-01-05T16:00:00-04:00",
+      "solta": "2027-01-05T22:00:00-04:00",
+      "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
+      "hype": 2,
+      "motivo_hype": "abertura ~20 mil pessoas; dia útil, parque até 22h, segue até 10/01",
+      "confirmado": true,
+      "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59322",
+      "atualizado_em": "2026-12-22T05:25:00-04:00",
+      "validade": "2027-01-06T02:00:00-04:00"
     },
     {
       "id": "santa-claus-rock-grego-2026-12-25",
@@ -566,16 +538,16 @@
     {
       "id": "corrida-da-virada-podium-2026-12-31",
       "nome": "6ª Corrida da Virada Podium Sport (não confirmado)",
-      "local": "Espaço Alternativo de Porto Velho",
-      "inicio": "2026-12-31T05:30:00-04:00",
-      "solta": "2026-12-31T07:30:00-04:00",
-      "ponto_espera": "entorno do Espaço Alternativo",
+      "local": "a definir pelo organizador (agregador indica Espaço Alternativo, não confirmado)",
+      "inicio": "2026-12-31T06:30:00-04:00",
+      "solta": "2026-12-31T09:00:00-04:00",
+      "ponto_espera": "largada/chegada a definir pelo organizador",
       "hype": 1,
-      "motivo_hype": "edição recorrente de virada, sem regulamento/inscrição oficial encontrados; solta estimada",
+      "motivo_hype": "6ª edição, kids 08h15 e café comunitário; local a definir no Sympla, solta estimada",
       "confirmado": false,
-      "fonte_url": "https://radiowebzs.com.br/agenda/ro",
-      "atualizado_em": "2026-12-21T05:25:00-04:00",
-      "validade": "2026-12-31T08:30:00-04:00"
+      "fonte_url": "https://www.sympla.com.br/evento/6a-corrida-da-virada-podium-sport/3633582",
+      "atualizado_em": "2026-12-22T05:25:00-04:00",
+      "validade": "2026-12-31T09:30:00-04:00"
     },
     {
       "id": "culto-virada-resgatando-2026-12-31",
@@ -646,20 +618,6 @@
       "fonte_url": "https://conteudo.feirin.com.br/feiras/feira-do-alphaville-porto-velho",
       "atualizado_em": "2026-12-21T05:25:00-04:00",
       "validade": "2027-01-04T22:00:00-04:00"
-    },
-    {
-      "id": "offcinaria-ressaca-2026-12-21",
-      "nome": "Segunda da Ressaca - Offcinaria",
-      "local": "Offcinaria Auto Pub, Rua Jacy Paraná, 1974, Mato Grosso",
-      "inicio": "2026-12-21T21:00:00-04:00",
-      "solta": "2026-12-22T02:00:00-04:00",
-      "ponto_espera": "esquina Jacy Paraná x Salgado Filho",
-      "hype": 0,
-      "motivo_hype": "nenhuma fonte pública encontrada em 21/12; grade anterior não confirmada",
-      "confirmado": false,
-      "fonte_url": "https://www.instagram.com/oficinariaautopub/",
-      "atualizado_em": "2026-12-21T05:25:00-04:00",
-      "validade": "2026-12-22T02:00:00-04:00"
     },
     {
       "id": "deep-tsunami-natal-2026-12-24",
