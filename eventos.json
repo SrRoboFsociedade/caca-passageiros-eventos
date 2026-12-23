@@ -1,22 +1,8 @@
 {
   "versao": 1,
   "cidade": "Porto Velho/RO",
-  "atualizado_em": "2026-12-22T05:25:00-04:00",
+  "atualizado_em": "2026-12-23T05:26:00-04:00",
   "eventos": [
-    {
-      "id": "pv-shopping-estendido-2026-12-22",
-      "nome": "Porto Velho Shopping horário estendido de Natal",
-      "local": "Porto Velho Shopping, Av. Rio Madeira, 3288",
-      "inicio": "2026-12-22T10:00:00-04:00",
-      "solta": "2026-12-22T23:00:00-04:00",
-      "ponto_espera": "embarque do shopping, Av. Rio Madeira",
-      "hype": 3,
-      "motivo_hype": "reta final de compras, fecha 23h",
-      "confirmado": true,
-      "fonte_url": "https://www.facebook.com/pvshopping/posts/pfbid0JgPaR77SKGMNqAypeunFksr9YiCvh6epn24eHqgdbMocfaVmjDCiLgYuv4fJXHeGl",
-      "atualizado_em": "2026-12-20T10:15:00-04:00",
-      "validade": "2026-12-22T23:00:00-04:00"
-    },
     {
       "id": "pv-shopping-estendido-2026-12-23",
       "nome": "Porto Velho Shopping horário estendido de Natal",
@@ -130,6 +116,20 @@
       "validade": "2027-01-01T08:00:00-04:00"
     },
     {
+      "id": "mega-reveillon-pisa-2026-12-31",
+      "nome": "Mega Réveillon da Pisa 2027 + Canal Remix",
+      "local": "Clube Esportivo OAB, Av. Rio de Janeiro, 6202, Lagoinha",
+      "inicio": "2026-12-31T22:00:00-04:00",
+      "solta": "2027-01-01T05:00:00-04:00",
+      "ponto_espera": "frente do Clube da OAB, Av. Rio de Janeiro",
+      "hype": 3,
+      "motivo_hype": "vídeo do organizador 1.206 curtidas e 301 comentários, lote podendo virar; solta estimada madrugada",
+      "confirmado": true,
+      "fonte_url": "https://www.sympla.com.br/evento/mega-reveillon-da-pisa-2027-canal-remix-2-palcos/3667290",
+      "atualizado_em": "2026-12-23T05:26:00-04:00",
+      "validade": "2027-01-01T08:00:00-04:00"
+    },
+    {
       "id": "reveillon-monarka-2026-12-31",
       "nome": "Réveillon zero1 WHITE 2027 - O Monarka",
       "local": "O Monarka, Av. Carlos Gomes, 1374, Centro",
@@ -184,34 +184,6 @@
       "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59322",
       "atualizado_em": "2026-12-20T05:26:00-04:00",
       "validade": "2027-01-04T02:00:00-04:00"
-    },
-    {
-      "id": "villa-kids-parque-2026-12-22",
-      "nome": "Villa Kids - Meu Presente de Natal (Princesas e Heróis)",
-      "local": "Parque da Cidade, Av. Calama, ao lado do Porto Velho Shopping",
-      "inicio": "2026-12-22T20:00:00-04:00",
-      "solta": "2026-12-22T21:30:00-04:00",
-      "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
-      "hype": 2,
-      "motivo_hype": "gratuito, personagens infantis, 2 sessões únicas; solta estimada, parque fecha 22h",
-      "confirmado": true,
-      "fonte_url": "https://agencia.portovelho.ro.gov.br/noticias/59364",
-      "atualizado_em": "2026-12-22T05:25:00-04:00",
-      "validade": "2026-12-22T22:00:00-04:00"
-    },
-    {
-      "id": "natal-porto-velho-luz-2026-12-22",
-      "nome": "Natal Porto Velho Luz - Parque da Cidade",
-      "local": "Parque da Cidade, Av. Calama, ao lado do Porto Velho Shopping",
-      "inicio": "2026-12-22T16:00:00-04:00",
-      "solta": "2026-12-22T22:00:00-04:00",
-      "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
-      "hype": 2,
-      "motivo_hype": "abertura ~20 mil pessoas; dia útil, fluxo menor",
-      "confirmado": true,
-      "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59322",
-      "atualizado_em": "2026-12-20T05:26:00-04:00",
-      "validade": "2026-12-23T02:00:00-04:00"
     },
     {
       "id": "villa-kids-parque-2026-12-23",
@@ -270,46 +242,18 @@
       "validade": "2026-12-25T02:00:00-04:00"
     },
     {
-      "id": "musical-o-jardim-2026-12-25-1830",
+      "id": "musical-o-jardim-2026-12-25-1815",
       "nome": "Musical de Natal: O Jardim",
       "local": "Teatro Palácio das Artes, Av. Presidente Dutra, 4183, Olaria",
-      "inicio": "2026-12-25T18:30:00-04:00",
-      "solta": "2026-12-25T20:15:00-04:00",
+      "inicio": "2026-12-25T18:15:00-04:00",
+      "solta": "2026-12-25T20:00:00-04:00",
       "ponto_espera": "frente do Palácio das Artes, Av. Presidente Dutra",
       "hype": 2,
-      "motivo_hype": "gratuito com 1 kg de alimento, 4 sessões em 2 dias",
+      "motivo_hype": "gratuito com 1 kg de alimento; Sympla confirma 25/12 18h15 e 26/12 20h (2 sessões, corrigido); solta estimada",
       "confirmado": true,
       "fonte_url": "https://www.sympla.com.br/evento/musical-de-natal-o-jardim/3683906",
-      "atualizado_em": "2026-12-20T10:15:00-04:00",
-      "validade": "2026-12-25T20:15:00-04:00"
-    },
-    {
-      "id": "musical-o-jardim-2026-12-25-2100",
-      "nome": "Musical de Natal: O Jardim",
-      "local": "Teatro Palácio das Artes, Av. Presidente Dutra, 4183, Olaria",
-      "inicio": "2026-12-25T21:00:00-04:00",
-      "solta": "2026-12-25T22:45:00-04:00",
-      "ponto_espera": "frente do Palácio das Artes, Av. Presidente Dutra",
-      "hype": 2,
-      "motivo_hype": "gratuito com 1 kg de alimento, 4 sessões em 2 dias",
-      "confirmado": true,
-      "fonte_url": "https://www.sympla.com.br/evento/musical-de-natal-o-jardim/3683906",
-      "atualizado_em": "2026-12-20T10:15:00-04:00",
-      "validade": "2026-12-25T22:45:00-04:00"
-    },
-    {
-      "id": "musical-o-jardim-2026-12-26-1600",
-      "nome": "Musical de Natal: O Jardim",
-      "local": "Teatro Palácio das Artes, Av. Presidente Dutra, 4183, Olaria",
-      "inicio": "2026-12-26T16:00:00-04:00",
-      "solta": "2026-12-26T18:15:00-04:00",
-      "ponto_espera": "frente do Palácio das Artes, Av. Presidente Dutra",
-      "hype": 2,
-      "motivo_hype": "gratuito com 1 kg de alimento, 4 sessões em 2 dias",
-      "confirmado": true,
-      "fonte_url": "https://www.sympla.com.br/evento/musical-de-natal-o-jardim/3683906",
-      "atualizado_em": "2026-12-20T10:15:00-04:00",
-      "validade": "2026-12-26T18:15:00-04:00"
+      "validade": "2026-12-25T20:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
     },
     {
       "id": "musical-o-jardim-2026-12-26-2000",
@@ -319,11 +263,11 @@
       "solta": "2026-12-26T21:45:00-04:00",
       "ponto_espera": "frente do Palácio das Artes, Av. Presidente Dutra",
       "hype": 2,
-      "motivo_hype": "gratuito com 1 kg de alimento, 4 sessões em 2 dias",
+      "motivo_hype": "gratuito com 1 kg de alimento; 2ª sessão confirmada na Sympla; solta estimada",
       "confirmado": true,
       "fonte_url": "https://www.sympla.com.br/evento/musical-de-natal-o-jardim/3683906",
-      "atualizado_em": "2026-12-20T10:15:00-04:00",
-      "validade": "2026-12-26T21:45:00-04:00"
+      "validade": "2026-12-26T21:45:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
     },
     {
       "id": "natal-porto-velho-luz-2026-12-28",
@@ -396,20 +340,6 @@
       "validade": "2027-01-01T04:00:00-04:00"
     },
     {
-      "id": "mega-reveillon-pisa-2026-12-31",
-      "nome": "Mega Réveillon da Pisa 2027 + Canal Remix",
-      "local": "Clube Esportivo OAB, Av. Rio de Janeiro, 6202, Lagoinha",
-      "inicio": "2026-12-31T22:00:00-04:00",
-      "solta": "2027-01-01T05:00:00-04:00",
-      "ponto_espera": "frente do Clube da OAB, Av. Rio de Janeiro",
-      "hype": 2,
-      "motivo_hype": "2,6 mil curtidas e 510 comentários, ingresso comprado nos comentários; pico 03h fim do open",
-      "confirmado": true,
-      "fonte_url": "https://www.sympla.com.br/evento/mega-reveillon-da-pisa-2027-canal-remix-2-palcos/3667290",
-      "atualizado_em": "2026-12-20T05:26:00-04:00",
-      "validade": "2027-01-01T08:00:00-04:00"
-    },
-    {
       "id": "ano-novo-grego-2026-12-31",
       "nome": "Ano Novo do Grego Original 2027",
       "local": "Grego Original, R. Sen. Álvaro Maia, 2405",
@@ -452,6 +382,20 @@
       "validade": "2027-01-01T06:00:00-04:00"
     },
     {
+      "id": "reveillon-ze-beer-2026-12-31",
+      "nome": "Réveillon do Zé - Zé Beer",
+      "local": "Zé Beer, Av. Lauro Sodré, 2182",
+      "inicio": "2026-12-31T21:00:00-04:00",
+      "solta": "2027-01-01T06:30:00-04:00",
+      "ponto_espera": "frente do Zé Beer, Av. Lauro Sodré",
+      "hype": 2,
+      "motivo_hype": "~700 curtidas e 44 comentários; shows até 4h30 e café 6h-7h, solta estimada",
+      "confirmado": true,
+      "fonte_url": "https://www.instagram.com/p/DhOgWZaksey/",
+      "validade": "2027-01-01T07:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
+    },
+    {
       "id": "amazon-lab-poente-2026-12-31",
       "nome": "Amazon Lab: O Novo Amanhecer (eletrônica)",
       "local": "Poente Madeira, Ramal São Sebastião, km 2,5",
@@ -487,11 +431,25 @@
       "solta": "2027-01-05T22:00:00-04:00",
       "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
       "hype": 2,
-      "motivo_hype": "abertura ~20 mil pessoas; dia útil, parque até 22h, segue até 10/01",
+      "motivo_hype": "abertura ~20 mil pessoas; dia útil, parque até 22h, programação prorrogada até 10/01",
       "confirmado": true,
       "fonte_url": "https://emdur.portovelho.ro.gov.br/noticias/59322",
-      "atualizado_em": "2026-12-22T05:25:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00",
       "validade": "2027-01-06T02:00:00-04:00"
+    },
+    {
+      "id": "natal-porto-velho-luz-2027-01-06",
+      "nome": "Natal Porto Velho Luz - Parque da Cidade",
+      "local": "Parque da Cidade, Av. Calama, ao lado do Porto Velho Shopping",
+      "inicio": "2027-01-06T16:00:00-04:00",
+      "solta": "2027-01-06T22:00:00-04:00",
+      "ponto_espera": "área de embarque/desembarque do Parque, Av. Calama",
+      "hype": 2,
+      "motivo_hype": "programação prorrogada até 10/01; dia útil, parque até 22h",
+      "confirmado": true,
+      "fonte_url": "https://www.portovelho.ro.gov.br/noticias/59322",
+      "validade": "2027-01-07T02:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
     },
     {
       "id": "santa-claus-rock-grego-2026-12-25",
@@ -578,6 +536,34 @@
       "validade": "2027-01-01T02:00:00-04:00"
     },
     {
+      "id": "reveillon-gamarra-2026-12-31",
+      "nome": "Réveillon Buteco do Gamarra (não confirmado)",
+      "local": "Buteco do Gamarra, Av. Pinheiro Machado, 703, São Cristóvão",
+      "inicio": "2026-12-31T22:00:00-04:00",
+      "solta": "2027-01-01T05:00:00-04:00",
+      "ponto_espera": "frente do Gamarra, Pinheiro Machado",
+      "hype": 1,
+      "motivo_hype": "250 curtidas e 12 comentários; início/fim não divulgados, horários estimados",
+      "confirmado": false,
+      "fonte_url": "https://www.instagram.com/p/Dgs9_nfpGxc/",
+      "validade": "2027-01-01T05:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
+    },
+    {
+      "id": "reveillon-narnia-2026-12-31",
+      "nome": "A Grande Virada 2027 - Nárnia Club (não confirmado)",
+      "local": "Aura Club (antiga Broadway) e Duna Cozinha & Bar, endereço a confirmar",
+      "inicio": "2026-12-31T22:00:00-04:00",
+      "solta": "2027-01-01T05:00:00-04:00",
+      "ponto_espera": "saídas do Aura Club e do Duna",
+      "hype": 1,
+      "motivo_hype": "215 curtidas e 5 comentários; endereço completo pendente, solta estimada",
+      "confirmado": false,
+      "fonte_url": "https://www.instagram.com/p/DhQSxNjpMty/",
+      "validade": "2027-01-01T05:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
+    },
+    {
       "id": "reveillon-royal-2026-12-31",
       "nome": "Réveillon Royal 2027 - Royal Prime (não confirmado)",
       "local": "Royal Prime, Av. Pinheiro Machado, 753, São Cristóvão",
@@ -632,6 +618,48 @@
       "fonte_url": "https://tocaonde.com.br/",
       "atualizado_em": "2026-12-21T05:25:00-04:00",
       "validade": "2026-12-25T06:00:00-04:00"
+    },
+    {
+      "id": "ressaca-natal-maninha-2026-12-25",
+      "nome": "Ressaca do Natal - Maninha Conveniência",
+      "local": "Maninha Conveniência, Av. Mamoré, 3977, Lagoinha",
+      "inicio": "2026-12-25T22:30:00-04:00",
+      "solta": "2026-12-26T03:30:00-04:00",
+      "ponto_espera": "frente do Maninha, Av. Mamoré",
+      "hype": 0,
+      "motivo_hype": "post do organizador 31 curtidas; até de manhã, solta estimada",
+      "confirmado": true,
+      "fonte_url": "https://www.instagram.com/p/DhKzcWFNWVs/",
+      "validade": "2026-12-26T04:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
+    },
+    {
+      "id": "ressaca-natal-capones-2026-12-26",
+      "nome": "Ressaca de Natal - Capone's Lounge Bar",
+      "local": "Capone's Lounge Bar, Av. Guaporé, 4731",
+      "inicio": "2026-12-26T23:00:00-04:00",
+      "solta": "2026-12-27T05:00:00-04:00",
+      "ponto_espera": "frente do Capone's, Av. Guaporé",
+      "hype": 0,
+      "motivo_hype": "post do organizador 37 curtidas; open bar 23h-5h",
+      "confirmado": true,
+      "fonte_url": "https://www.instagram.com/reel/DhQjVbVJiIp/",
+      "validade": "2026-12-27T05:00:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
+    },
+    {
+      "id": "reveillon-maximo-2026-12-31",
+      "nome": "Réveillon no Máximo - Máximo Sabor & Som (não confirmado)",
+      "local": "Máximo Sabor & Som, Av. Amazonas, 2624, Nova Porto Velho",
+      "inicio": "2026-12-31T22:00:00-04:00",
+      "solta": "2027-01-01T06:00:00-04:00",
+      "ponto_espera": "frente do Máximo, Av. Amazonas",
+      "hype": 0,
+      "motivo_hype": "63 curtidas e 8 comentários; café 5h30, início não divulgado, horários estimados",
+      "confirmado": false,
+      "fonte_url": "https://www.instagram.com/reel/Dg6Lp7yFkZr/",
+      "validade": "2027-01-01T06:30:00-04:00",
+      "atualizado_em": "2026-12-23T05:26:00-04:00"
     }
   ]
 }
